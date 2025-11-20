@@ -1,0 +1,13 @@
+Extreme cold : 
+
+Route in Siberia, Russia (Tested to frequently reach -40°C in winter)
+
+start_coord = (72.3690, 126.4986)  # Oymyakon area (coldest inhabited place)
+end_coord = (72.8000, 127.4000)    # 50km northeast
+
+Extreme hot : 
+
+Route in Death Valley, USA (Hottest place on Earth)
+
+start_coord = (36.4611, -116.8667)  # Furnace Creek
+end_coord = (36.9123, -117.4665)    # 50km northwest

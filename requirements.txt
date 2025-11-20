@@ -1,0 +1,5 @@
+streamlit
+folium streamlit-folium
+streamlit folium geopy streamlit-folium requests pillow
+geopy
+requests
